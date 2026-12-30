@@ -28,11 +28,11 @@
 
 ```
 osgi-repackaged-bundles/
-├── pom.xml                          # Root reactor POM listing all 44 modules
+├── pom.xml                          # Root reactor POM listing all 43 modules
 ├── .mvn/                            # Maven Wrapper config, extensions, JVM settings
 ├── .github/workflows/               # CI/CD: release workflow, JIRA-to-PR integration
 ├── openspec/                        # OpenSpec specification-driven development
-├── <vendor>.<library>-<version>/    # Individual bundle modules (44 total)
+├── <vendor>.<library>-<version>/    # Individual bundle modules (43 total)
 │   └── pom.xml                      #   Bundle packaging config
 └── org.restlet-2.3.12/              # Example of a multi-module bundle (reactor + sub-modules)
     ├── pom.xml                      #   Reactor POM
@@ -60,7 +60,7 @@ Modules are grouped by vendor/domain. Each wraps a third-party library as an OSG
 
 | Module | Version | Purpose |
 |--------|---------|---------|
-| `org.apache.poi-3.13.1` through `5.2.3` | Multiple | Office document formats (Excel, Word, PowerPoint) |
+| `org.apache.poi-3.13.1` / `org.apache.poi-3.17` / `org.apache.poi-4.0.1` / `org.apache.poi-4.1.2` / `org.apache.poi-5.2.3` | Multiple | Office document formats (Excel, Word, PowerPoint) |
 | `org.apache.lucene-7.0.1` | 7.0.1 | Full-text search engine |
 | `org.apache.solr-7.0.1` | 7.0.1 | Search platform built on Lucene |
 | `org.apache.directory.api-1.0.0-RC2` | 1.0.0-RC2 | LDAP directory API |
@@ -72,7 +72,7 @@ Modules are grouped by vendor/domain. Each wraps a third-party library as an OSG
 | `org.eclipse.xtext-2.29.0` | 2.29.0 | Xtext language framework |
 | `org.eclipse.xbase-2.29.0` | 2.29.0 | Xbase expression language |
 | `org.eclipse.epsilon-2.4.0` | 2.4.0 | Epsilon model management |
-| `org.eclipse.uml2-5.0.0` | 5.0.0 | UML2 modeling framework |
+| `org.eclipse.uml2-5.0.0-v20140602-0749` | 5.0.0 | UML2 modeling framework |
 | `org.eclipse.jdt.ecj-3.21.0` | 3.21.0 | Eclipse Java Compiler |
 
 ### Document Processing
@@ -82,7 +82,7 @@ Modules are grouped by vendor/domain. Each wraps a third-party library as an OSG
 | `org.docx4j-2.1.5` | 2.1.5 | DOCX document manipulation |
 | `fr.opensagres.xdocreport-1.0.6` | 1.0.6 | Template-based document generation |
 | `com.lowagie.itext-2.1.7` | 2.1.7 | PDF generation |
-| `org.jxls-2.6.0` / `2.10.0` / `3.0.0` | Multiple | Excel template engine |
+| `org.jxls-2.6.0` / `org.jxls-2.10.0` / `org.jxls-3.0.0` | Multiple | Excel template engine |
 | `org.odftoolkit.odfdom-java-0.8.7` | 0.8.7 | ODF document processing |
 
 ### Data & Utilities
@@ -90,7 +90,7 @@ Modules are grouped by vendor/domain. Each wraps a third-party library as an OSG
 | Module | Version | Purpose |
 |--------|---------|---------|
 | `io.vavr-0.10.4` | 0.10.4 | Functional programming for Java |
-| `io.github.resilience4j-1.7.1` / `2.0.2` | Multiple | Fault tolerance library |
+| `io.github.resilience4j-1.7.1` / `io.github.resilience4j-2.0.2` | Multiple | Fault tolerance library |
 | `ma.glasnost.orika-1.5.4` | 1.5.4 | Java bean mapping |
 | `com.tdunning.t-digest-3.2` | 3.2 | Quantile estimation |
 | `org.functionaljava-4.8.1` | 4.8.1 | Functional programming primitives |
@@ -160,7 +160,7 @@ Modules are grouped by vendor/domain. Each wraps a third-party library as an OSG
 
 | File | Purpose |
 |------|---------|
-| `pom.xml` | Root reactor POM — lists all 44 modules |
+| `pom.xml` | Root reactor POM — lists all 43 modules |
 | `<module>/pom.xml` | Bundle definition — dependencies, Export/Import-Package, Embed-Dependency |
 | `.mvn/jvm.config` | JVM memory settings: `-Xms1024m -Xmx2048m` |
 | `.mvn/extensions.xml` | Maven extensions for wagon protocols and build timing |
