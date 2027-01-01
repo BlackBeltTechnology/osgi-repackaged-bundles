@@ -1,0 +1,18 @@
+[
+  {
+    "path": "fr.opensagres.xdocreport-2.1.0/src/main/resources/META-INF/services.old",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "org.eclipse.epsilon-2.4.0/src/main/resources/org/eclipse/epsilon/egl/config",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "org.eclipse.epsilon-2.5.0/src/main/resources/org/eclipse/epsilon/egl/config",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "org.eclipse.epsilon-2.8.0/src/main/resources/org/eclipse/epsilon/egl/config",
+    "reason": "Third-party files, not maintained here"
+  }
+]
